@@ -1,0 +1,18 @@
+{"received": 0, "kind": "job", "source": "desk", "data": {"id": "R1", "device": "A", "version": "v1"}}
+{"received": 2, "kind": "loaded", "source": "tablet", "data": {"version": "v1", "parts": ["a", "b"], "boot": 3}}
+{"received": 4, "kind": "evidence", "source": "tablet", "data": {"work": "R1", "step": "S1", "version": "v1", "boot": 3, "id": "p1", "at": 4}}
+{"received": 8, "kind": "offer", "source": "desk", "data": {"version": "v2", "region": "east", "by": 52}}
+{"received": 11, "kind": "segment", "source": "tablet", "data": {"version": "v2", "part": "c", "boot": 3}}
+{"received": 15, "kind": "offline", "source": "tablet", "data": {}}
+{"received": 16, "kind": "job", "source": "desk", "data": {"id": "R2", "device": "B", "version": "v2"}}
+{"received": 18, "kind": "evidence", "source": "tablet", "data": {"work": "R1", "step": "S2", "version": "v1", "boot": 3, "id": "e2", "at": 14}}
+{"received": 23, "kind": "reboot", "source": "tablet", "data": {"boot": 4, "loaded": "v1", "parts": ["a", "b", "c"]}}
+{"received": 25, "kind": "segment", "source": "tablet", "data": {"version": "v2", "part": "d", "boot": 4}}
+{"received": 30, "kind": "loaded", "source": "tablet", "data": {"version": "v2", "parts": ["a", "c", "d"], "boot": 4}}
+{"received": 32, "kind": "disabled", "source": "desk", "data": {"version": "v2", "step": "S3", "region": "east", "from": 31}}
+{"received": 35, "kind": "loaded", "source": "tablet", "data": {"version": "v1", "parts": ["a", "b"], "boot": 3, "at": 13}}
+{"received": 41, "kind": "sign_request", "source": "desk", "data": {"work": "R1", "want": "latest"}}
+{"received": 49, "kind": "manual", "source": "desk", "data": {"work": "R1", "step": "S3", "approval": "hand-check", "at": 48}}
+{"received": 52, "kind": "evidence", "source": "tablet", "data": {"work": "R1", "step": "S2", "version": "v2", "boot": 4, "id": "e3", "at": 51, "instrument": "calB"}}
+{"received": 56, "kind": "receipt", "source": "site", "data": {"work": "R1", "evidence": "e3", "at": 55}}
+{"received": 59, "kind": "sign_request", "source": "desk", "data": {"work": "R1", "want": "latest"}}

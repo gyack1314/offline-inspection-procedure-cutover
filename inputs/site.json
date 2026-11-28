@@ -1,0 +1,63 @@
+{
+  "storage": 18,
+  "send_slots": 1,
+  "assets": {
+    "a": 6,
+    "b": 5,
+    "c": 5,
+    "d": 4
+  },
+  "packages": {
+    "v1": {
+      "parts": [
+        "a",
+        "b"
+      ],
+      "steps": {
+        "S1": {
+          "input": "old",
+          "after": [],
+          "evidence": "photo"
+        },
+        "S2": {
+          "input": "calA",
+          "after": [
+            "S1"
+          ],
+          "evidence": "reading"
+        }
+      }
+    },
+    "v2": {
+      "parts": [
+        "a",
+        "c",
+        "d"
+      ],
+      "steps": {
+        "S1": {
+          "input": "old",
+          "after": [],
+          "evidence": "photo",
+          "text": "adapted"
+        },
+        "S2": {
+          "input": "calB",
+          "after": [
+            "S1",
+            "S3"
+          ],
+          "evidence": "reading"
+        },
+        "S3": {
+          "input": "calB",
+          "after": [
+            "S1"
+          ],
+          "evidence": "proof"
+        }
+      }
+    }
+  },
+  "uploaded_receipts": "站点 receipt 表示对应证据已实际收到。设备工单初始区域都为 east。"
+}
