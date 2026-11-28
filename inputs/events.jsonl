@@ -2,12 +2,12 @@
 {"received": 2, "kind": "loaded", "source": "tablet", "data": {"version": "v1", "parts": ["a", "b"], "boot": 3}}
 {"received": 4, "kind": "evidence", "source": "tablet", "data": {"work": "R1", "step": "S1", "version": "v1", "boot": 3, "id": "p1", "at": 4}}
 {"received": 8, "kind": "offer", "source": "desk", "data": {"version": "v2", "region": "east", "by": 52}}
-{"received": 11, "kind": "segment", "source": "tablet", "data": {"version": "v2", "part": "c", "boot": 3}}
+{"received": 11, "kind": "segment", "source": "tablet", "data": {"version": "v2", "part": "c", "boot": 3, "sha256": "90a33222ef1c872e98591f4bd010d5fa5e2413485c6d88ece111dc4f15afbebf"}}
 {"received": 15, "kind": "offline", "source": "tablet", "data": {}}
 {"received": 16, "kind": "job", "source": "desk", "data": {"id": "R2", "device": "B", "version": "v2"}}
 {"received": 18, "kind": "evidence", "source": "tablet", "data": {"work": "R1", "step": "S2", "version": "v1", "boot": 3, "id": "e2", "at": 14}}
 {"received": 23, "kind": "reboot", "source": "tablet", "data": {"boot": 4, "loaded": "v1", "parts": ["a", "b", "c"]}}
-{"received": 25, "kind": "segment", "source": "tablet", "data": {"version": "v2", "part": "d", "boot": 4}}
+{"received": 25, "kind": "segment", "source": "tablet", "data": {"version": "v2", "part": "d", "boot": 4, "sha256": "1b876e32bb608ed59105f8f35f578720c5c2d7aca888eea951034fe025819744"}}
 {"received": 30, "kind": "loaded", "source": "tablet", "data": {"version": "v2", "parts": ["a", "c", "d"], "boot": 4}}
 {"received": 32, "kind": "disabled", "source": "desk", "data": {"version": "v2", "step": "S3", "region": "east", "from": 31}}
 {"received": 35, "kind": "loaded", "source": "tablet", "data": {"version": "v1", "parts": ["a", "b"], "boot": 3, "at": 13}}

@@ -59,5 +59,20 @@
       }
     }
   },
-  "uploaded_receipts": "站点 receipt 表示对应证据已实际收到。设备工单初始区域都为 east。"
+  "uploaded_receipts": "站点 receipt 表示对应证据已实际收到。设备工单初始区域都为 east。",
+  "assets_encoding": "UTF-8，storage 单位为合成设备的占用块数，与文件编码后的字节数独立。",
+  "asset_index": {
+    "a": {
+      "sha256": "8fe926aa66a102598cad0d001b4538838ba8ba01d9189073786ff5165499937b"
+    },
+    "b": {
+      "sha256": "15b6cb69d751ab3dcc642f1be24c5303131f4d1947307bf5b0c1739cd80868f7"
+    },
+    "c": {
+      "sha256": "90a33222ef1c872e98591f4bd010d5fa5e2413485c6d88ece111dc4f15afbebf"
+    },
+    "d": {
+      "sha256": "1b876e32bb608ed59105f8f35f578720c5c2d7aca888eea951034fe025819744"
+    }
+  }
 }
